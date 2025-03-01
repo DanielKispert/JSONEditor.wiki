@@ -1,0 +1,1 @@
+a schema for editing law JSON files for the video game [Eco](https://play.eco/)
